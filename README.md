@@ -1,0 +1,2 @@
+## this is my new repo
+Penetration testing, also known as pen testing or ethical hacking, is a security exercise where a cybersecurity expert simulates a cyberattack on a computer system to identify vulnerabilities. This proactive approach helps organizations understand their security posture and fix weaknesses before malicious actors can exploit them. By mimicking real-world attacks, penetration testing reveals how well a system can withstand various threats.
